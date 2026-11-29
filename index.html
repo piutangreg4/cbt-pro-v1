@@ -2457,7 +2457,7 @@
       STATE.session = null;
       document.getElementById('teacherAppView').classList.add('hidden');
       document.getElementById('studentDashboardView').classList.add('hidden');
-      document.getElementById('examRunnerViewdocument.getElementById('examRunnerView').classList.add('hidden');
+      document.getElementById('examRunnerView').classList.add('hidden');
       document.getElementById('loginView').classList.remove('hidden');
       document.getElementById('loginPassword').value = '';
       showToast('Anda telah keluar dari aplikasi.', 'info');
@@ -2465,7 +2465,7 @@
 
     function routeByRole() {
       document.getElementById('loginView').classList.add('hidden');
-      if (STATE.session.Role === 'TEACHER') {
+      if (STATE.session.Role === 'GURU' || STATE.session.Role === 'TEACHER') {
         document.getElementById('studentDashboardView').classList.add('hidden');
         document.getElementById('examRunnerView').classList.add('hidden');
         document.getElementById('teacherAppView').classList.remove('hidden');
